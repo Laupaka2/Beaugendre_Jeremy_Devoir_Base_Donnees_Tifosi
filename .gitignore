@@ -16,6 +16,3 @@ Thumbs.db
 # Logs
 *.log
 
-# Fichiers Excel (si vous les ajoutez plus tard)
-*.xlsx
-*.xls
