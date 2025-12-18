@@ -1,0 +1,21 @@
+{
+  "name": "tifosi-excel-to-sql",
+  "version": "1.0.0",
+  "description": "Script de conversion des fichiers Excel en SQL pour la base de données TIFOSI",
+  "main": "convert_excel_to_sql.js",
+  "scripts": {
+    "convert": "node convert_excel_to_sql.js"
+  },
+  "keywords": [
+    "excel",
+    "sql",
+    "conversion",
+    "tifosi"
+  ],
+  "author": "Beaugendre Jérémy",
+  "license": "ISC",
+  "dependencies": {
+    "xlsx": "^0.18.5"
+  }
+}
+
